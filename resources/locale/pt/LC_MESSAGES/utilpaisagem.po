@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Útil paisagem 0.8.1\n"
 "Report-Msgid-Bugs-To: utilpaisagem.locale@visaocatolica.com.br\n"
-"POT-Creation-Date: 2026-12-17 19:33-0300\n"
-"PO-Revision-Date: 2026-12-17 19:34-0300\n"
+"POT-Creation-Date: 2026-12-17 21:07-0300\n"
+"PO-Revision-Date: 2026-12-17 21:07-0300\n"
 "Last-Translator: Leandro Arndt <utilpaisagem.locale@visaocatolica.com.br>\n"
 "Language-Team: pt <utilpaisagem.locale@visaocatolica.com.br>\\nPlural-Forms: "
 "nplurals=2; plural=(n != 1);\n"
@@ -123,7 +123,7 @@ msgstr "Baixar ladrilho"
 msgid "Tile information"
 msgstr "Informações do ladrilho"
 
-#: utilpaisagem/gui/main.py:209 utilpaisagem/gui/tile_info.py:174
+#: utilpaisagem/gui/main.py:209 utilpaisagem/gui/tile_info.py:180
 msgid "Show tile image"
 msgstr "Mostrar imagem do ladrilho"
 
@@ -756,99 +756,104 @@ msgstr ""
 msgid "Information for tile {tile}"
 msgstr "Informação do ladrilho {tile}"
 
-#: utilpaisagem/gui/tile_info.py:53
+#: utilpaisagem/gui/tile_info.py:54
 #, python-brace-format
-msgid "(Latitude {lat}, longitude {lon})"
-msgstr "(Latitude {lat}, longitude {lon})"
+msgid "Latitude: {lat_top} to {lat_bottom}."
+msgstr "Latitude: {lat_top} até {lat_bottom}."
 
-#: utilpaisagem/gui/tile_info.py:61
+#: utilpaisagem/gui/tile_info.py:58
+#, python-brace-format
+msgid "Longitude: {lon_left} to {lon_right}."
+msgstr "Longitude: {lon_left} até {lon_right}."
+
+#: utilpaisagem/gui/tile_info.py:67
 msgid "Tile path:"
 msgstr "Caminho do ladrilho:"
 
-#: utilpaisagem/gui/tile_info.py:74
+#: utilpaisagem/gui/tile_info.py:80
 msgid "File format:"
 msgstr "Formato do arquivo:"
 
-#: utilpaisagem/gui/tile_info.py:83
+#: utilpaisagem/gui/tile_info.py:89
 msgid "Calculated dimensions:"
 msgstr "Dimensões calculadas:"
 
-#: utilpaisagem/gui/tile_info.py:92
+#: utilpaisagem/gui/tile_info.py:98
 msgid "Image file size:"
 msgstr "Tamanho do arquivo de imagem:"
 
-#: utilpaisagem/gui/tile_info.py:109
+#: utilpaisagem/gui/tile_info.py:115
 msgid "Download status:"
 msgstr "Resultado do download:"
 
-#: utilpaisagem/gui/tile_info.py:113
+#: utilpaisagem/gui/tile_info.py:119
 msgid "downloaded with failures."
 msgstr "baixado com falhas."
 
-#: utilpaisagem/gui/tile_info.py:113
+#: utilpaisagem/gui/tile_info.py:119
 msgid "success."
 msgstr "sucesso."
 
-#: utilpaisagem/gui/tile_info.py:126
+#: utilpaisagem/gui/tile_info.py:132
 msgid "Download image division:"
 msgstr "Divisão da imagem para download:"
 
-#: utilpaisagem/gui/tile_info.py:130
+#: utilpaisagem/gui/tile_info.py:136
 #, python-brace-format
 msgid "{lines} lines, {columns} columns."
 msgstr "{lines} linhas, {columns} colunas."
 
-#: utilpaisagem/gui/tile_info.py:141
+#: utilpaisagem/gui/tile_info.py:147
 msgid "Download failures:"
 msgstr "Falhas de download:"
 
-#: utilpaisagem/gui/tile_info.py:153
+#: utilpaisagem/gui/tile_info.py:159
 msgid "Protected tile:"
 msgstr "Ladrilho protegido:"
 
-#: utilpaisagem/gui/tile_info.py:157
+#: utilpaisagem/gui/tile_info.py:163
 msgid "yes."
 msgstr "sim."
 
-#: utilpaisagem/gui/tile_info.py:157
+#: utilpaisagem/gui/tile_info.py:163
 msgid "no."
 msgstr "não."
 
-#: utilpaisagem/gui/tile_info.py:164
+#: utilpaisagem/gui/tile_info.py:170
 #, python-brace-format
 msgid "No files found for tile {tile}."
 msgstr "Nenhum arquivo encontrado para o ladrilho {tile}."
 
-#: utilpaisagem/gui/tile_info.py:180
+#: utilpaisagem/gui/tile_info.py:186
 msgid "Close"
 msgstr "Fechar"
 
-#: utilpaisagem/gui/tile_info.py:190
+#: utilpaisagem/gui/tile_info.py:196
 msgid "Loading image..."
 msgstr "Carregando imagem..."
 
-#: utilpaisagem/gui/tile_info.py:200
+#: utilpaisagem/gui/tile_info.py:206
 msgid "Tile image:"
 msgstr "Imagem do ladrilho:"
 
-#: utilpaisagem/gui/tile_info.py:205
+#: utilpaisagem/gui/tile_info.py:211
 msgid "Image loaded."
 msgstr "Imagem carregada."
 
-#: utilpaisagem/gui/tile_info.py:208 utilpaisagem/gui/tile_info.py:216
+#: utilpaisagem/gui/tile_info.py:214 utilpaisagem/gui/tile_info.py:222
 msgid "Cannot display image"
 msgstr "Impossível mostrar imagem"
 
-#: utilpaisagem/gui/tile_info.py:209
+#: utilpaisagem/gui/tile_info.py:215
 #, python-brace-format
 msgid "Cannot display image for tile {tile}: file not found."
 msgstr "Impossível exibir imagem para o ladrilho {tile}: arquivo não encontrado."
 
-#: utilpaisagem/gui/tile_info.py:213 utilpaisagem/gui/tile_info.py:222
+#: utilpaisagem/gui/tile_info.py:219 utilpaisagem/gui/tile_info.py:228
 msgid "Cannot load image."
 msgstr "Impossível carregar imagem."
 
-#: utilpaisagem/gui/tile_info.py:217
+#: utilpaisagem/gui/tile_info.py:223
 #, python-brace-format
 msgid "Cannot display image for tile {tile}: size exceeds limit ({limit} pixels)."
 msgstr ""
@@ -1185,3 +1190,6 @@ msgstr "Erro baixando célula {index}[{line}][{cell}]: {e}."
 
 #~ msgid "Center map on aircraft and show the corresponding scenery tile."
 #~ msgstr "Centraliza o mapa na aeronave e mostra o ladrilho correspondente."
+
+#~ msgid "(Latitude {lat}, longitude {lon})"
+#~ msgstr "(Latitude {lat}, longitude {lon})"
