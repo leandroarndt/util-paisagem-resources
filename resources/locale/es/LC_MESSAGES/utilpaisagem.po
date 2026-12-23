@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Útil paisagem 0.7\n"
 "Report-Msgid-Bugs-To: utilpaisagem.locale@visaocatolica.com.br\n"
-"POT-Creation-Date: 2026-12-17 21:07-0300\n"
+"POT-Creation-Date: 2026-12-22 23:48-0300\n"
 "PO-Revision-Date: 2026-11-23 08:47-0300\n"
 "Last-Translator: Michat <EMAIL@ADDRESS>\n"
 "Language: es\n"
@@ -58,7 +58,7 @@ msgstr "Error al extraer las coordenadas de Flightgear (\"{exception}\")"
 msgid "Aircraft position is latitude {lat:.02f}, longitude {lon:.02f}"
 msgstr "La posición de la aeronave es latitud. {lat:.02f} longitud {lon:.02f}"
 
-#: utilpaisagem/gui/agents.py:227 utilpaisagem/gui/main.py:566
+#: utilpaisagem/gui/agents.py:227 utilpaisagem/gui/main.py:571
 msgid "Welcome to Útil paisagem"
 msgstr "Bienvenido a Útil paisagem"
 
@@ -77,356 +77,361 @@ msgstr "Todas {total} teselas han sido procesadas."
 msgid "Disk space used: {space} MB ({protected} MB protected)."
 msgstr "Espacio en disco utilizado: {space} MB."
 
-#: utilpaisagem/gui/main.py:161
+#: utilpaisagem/gui/main.py:162
 msgid "Show orthophotos folder"
 msgstr "Mostrar la carpeta de ortofotos \"Orthophotos\""
 
-#: utilpaisagem/gui/main.py:165
+#: utilpaisagem/gui/main.py:166
 msgid "Rescan downloaded tiles"
 msgstr "Reescanear las teselas descargadas"
 
-#: utilpaisagem/gui/main.py:169
+#: utilpaisagem/gui/main.py:170
 msgid "Enforce disk usage limit"
 msgstr "Imponer un limite de uso del disco"
 
-#: utilpaisagem/gui/main.py:173
+#: utilpaisagem/gui/main.py:174
 msgid "Update translations"
 msgstr ""
 
-#: utilpaisagem/gui/main.py:178
+#: utilpaisagem/gui/main.py:179
 msgid "Quit"
 msgstr "Salir"
 
-#: utilpaisagem/gui/main.py:183
+#: utilpaisagem/gui/main.py:184
 msgid "Copy tile index"
 msgstr "Copiar el indice de la tesela"
 
-#: utilpaisagem/gui/main.py:187
+#: utilpaisagem/gui/main.py:188
 msgid "Copy coordinates"
 msgstr "Copiar las coordenadas"
 
-#: utilpaisagem/gui/main.py:191
+#: utilpaisagem/gui/main.py:192
 #, fuzzy
 msgid "Paste coordinates"
 msgstr "Copiar las coordenadas"
 
-#: utilpaisagem/gui/main.py:196 utilpaisagem/gui/main.py:560
-msgid "Settings"
-msgstr "Configuración"
-
-#: utilpaisagem/gui/main.py:201 utilpaisagem/gui/main.py:403
+#: utilpaisagem/gui/main.py:197 utilpaisagem/gui/main.py:408
 msgid "Download tile"
 msgstr "Descargar la tesela"
 
-#: utilpaisagem/gui/main.py:205
+#: utilpaisagem/gui/main.py:201
 msgid "Tile information"
 msgstr ""
 
-#: utilpaisagem/gui/main.py:209 utilpaisagem/gui/tile_info.py:180
+#: utilpaisagem/gui/main.py:205 utilpaisagem/gui/tile_info.py:180
 msgid "Show tile image"
 msgstr "Mostrar imagen de teselas"
 
-#: utilpaisagem/gui/main.py:213 utilpaisagem/gui/main.py:413
+#: utilpaisagem/gui/main.py:209 utilpaisagem/gui/main.py:418
 #, fuzzy
 msgid "Protect tile"
 msgstr "Sélectionar una tesela"
 
-#: utilpaisagem/gui/main.py:217
+#: utilpaisagem/gui/main.py:213
 #, fuzzy
 msgid "Unprotect tile"
 msgstr "Sélectionar una tesela"
 
-#: utilpaisagem/gui/main.py:221
+#: utilpaisagem/gui/main.py:217
 msgid "Delete tile"
 msgstr "Borrar tesela"
 
-#: utilpaisagem/gui/main.py:226 utilpaisagem/gui/main.py:408
+#: utilpaisagem/gui/main.py:222 utilpaisagem/gui/main.py:413
 msgid "Download region"
 msgstr "Descargar la región"
 
-#: utilpaisagem/gui/main.py:230 utilpaisagem/gui/main.py:418
+#: utilpaisagem/gui/main.py:226 utilpaisagem/gui/main.py:423
 #, fuzzy
 msgid "Protect region"
 msgstr "Borrar la región"
 
-#: utilpaisagem/gui/main.py:234
+#: utilpaisagem/gui/main.py:230
 #, fuzzy
 msgid "Unprotect region"
 msgstr "Borrar la región"
 
-#: utilpaisagem/gui/main.py:238
+#: utilpaisagem/gui/main.py:234
 msgid "Delete region"
 msgstr "Borrar la región"
 
-#: utilpaisagem/gui/main.py:243 utilpaisagem/gui/main.py:485
+#: utilpaisagem/gui/main.py:239 utilpaisagem/gui/main.py:490
 msgid "Load route"
 msgstr "Cargar ruta"
 
-#: utilpaisagem/gui/main.py:247 utilpaisagem/gui/main.py:490
+#: utilpaisagem/gui/main.py:243 utilpaisagem/gui/main.py:495
 msgid "Clear route"
 msgstr "Limpiar ruta"
 
-#: utilpaisagem/gui/main.py:251 utilpaisagem/gui/main.py:495
+#: utilpaisagem/gui/main.py:247 utilpaisagem/gui/main.py:500
 msgid "Download route"
 msgstr "Descargar ruta"
 
-#: utilpaisagem/gui/main.py:255 utilpaisagem/gui/main.py:500
+#: utilpaisagem/gui/main.py:251 utilpaisagem/gui/main.py:505
 #, fuzzy
 msgid "Protect route"
 msgstr "Cargar ruta"
 
-#: utilpaisagem/gui/main.py:259
+#: utilpaisagem/gui/main.py:255
 msgid "Unprotect route"
 msgstr ""
 
-#: utilpaisagem/gui/main.py:263
+#: utilpaisagem/gui/main.py:259
 #, fuzzy
 msgid "Delete route scenery"
 msgstr "Borrar la región"
 
-#: utilpaisagem/gui/main.py:268
+#: utilpaisagem/gui/main.py:264
+#, fuzzy
+msgid "Advanced settings"
+msgstr "Configuración"
+
+#: utilpaisagem/gui/main.py:269
 msgid "Online manual"
 msgstr "Manual en línea"
 
-#: utilpaisagem/gui/main.py:272
+#: utilpaisagem/gui/main.py:273
 msgid "Latest release"
 msgstr "Ultima versión"
 
-#: utilpaisagem/gui/main.py:276
+#: utilpaisagem/gui/main.py:277
 msgid "License"
 msgstr ""
 
-#: utilpaisagem/gui/main.py:280
+#: utilpaisagem/gui/main.py:281
 msgid "Found a bug?"
 msgstr "¿Encontraste un error?"
 
-#: utilpaisagem/gui/main.py:284
+#: utilpaisagem/gui/main.py:285
 #, fuzzy
 msgid "Contributors list"
 msgstr "Contribuir"
 
-#: utilpaisagem/gui/main.py:288
+#: utilpaisagem/gui/main.py:289
 msgid "Contribute"
 msgstr "Contribuir"
 
-#: utilpaisagem/gui/main.py:292
+#: utilpaisagem/gui/main.py:293
 msgid "Donate"
 msgstr "Donar"
 
-#: utilpaisagem/gui/main.py:296
+#: utilpaisagem/gui/main.py:297
 msgid "File"
 msgstr "Archivo"
 
-#: utilpaisagem/gui/main.py:300
+#: utilpaisagem/gui/main.py:301
 msgid "Edit"
 msgstr "Edición"
 
-#: utilpaisagem/gui/main.py:304
+#: utilpaisagem/gui/main.py:305
 #, fuzzy
 msgid "Tile"
 msgstr "Archivo"
 
-#: utilpaisagem/gui/main.py:308
+#: utilpaisagem/gui/main.py:309
 #, fuzzy
 msgid "Region"
 msgstr "Borrar la región"
 
-#: utilpaisagem/gui/main.py:312
+#: utilpaisagem/gui/main.py:313
 #, fuzzy
 msgid "Route"
 msgstr "Cargar ruta"
 
-#: utilpaisagem/gui/main.py:316
+#: utilpaisagem/gui/main.py:317 utilpaisagem/gui/main.py:565
+msgid "Settings"
+msgstr "Configuración"
+
+#: utilpaisagem/gui/main.py:321
 msgid "Help"
 msgstr "Ayuda"
 
-#: utilpaisagem/gui/main.py:338
+#: utilpaisagem/gui/main.py:343
 msgid "Address or ICAO code:"
 msgstr "Dirección o código ICAO:"
 
-#: utilpaisagem/gui/main.py:342
+#: utilpaisagem/gui/main.py:347
 msgid "Search"
 msgstr "Buscar"
 
-#: utilpaisagem/gui/main.py:356
+#: utilpaisagem/gui/main.py:361
 msgid "Select tile"
 msgstr "Sélectionar una tesela"
 
-#: utilpaisagem/gui/main.py:361 utilpaisagem/gui/main.py:423
+#: utilpaisagem/gui/main.py:366 utilpaisagem/gui/main.py:428
 msgid "Add waypoint"
 msgstr "Añadir un punto de paso"
 
-#: utilpaisagem/gui/main.py:378
+#: utilpaisagem/gui/main.py:383
 msgid "Tile index:"
 msgstr "Indice de teselas:"
 
-#: utilpaisagem/gui/main.py:386
+#: utilpaisagem/gui/main.py:391
 msgid "Latitude:"
 msgstr "Latitud:"
 
-#: utilpaisagem/gui/main.py:395
+#: utilpaisagem/gui/main.py:400
 msgid "Longitude:"
 msgstr "Longitud:"
 
-#: utilpaisagem/gui/main.py:446
+#: utilpaisagem/gui/main.py:451
 msgid "Waypoints:"
 msgstr "Puntos de paso:"
 
-#: utilpaisagem/gui/main.py:465
+#: utilpaisagem/gui/main.py:470
 msgid "Rename"
 msgstr "Renombrar"
 
-#: utilpaisagem/gui/main.py:470
+#: utilpaisagem/gui/main.py:475
 msgid "Remove Waypoint"
 msgstr "Eliminar punto de paso"
 
-#: utilpaisagem/gui/main.py:475
+#: utilpaisagem/gui/main.py:480
 msgid "Up"
 msgstr "Siguiente"
 
-#: utilpaisagem/gui/main.py:480
+#: utilpaisagem/gui/main.py:485
 msgid "Down"
 msgstr "Anterior"
 
-#: utilpaisagem/gui/main.py:525 utilpaisagem/gui/main.py:1164
+#: utilpaisagem/gui/main.py:530 utilpaisagem/gui/main.py:1169
 msgid "Follow aircraft"
 msgstr "Seguir a la aeronave"
 
-#: utilpaisagem/gui/main.py:530 utilpaisagem/gui/main.py:1165
+#: utilpaisagem/gui/main.py:535 utilpaisagem/gui/main.py:1170
 msgid "Follow aircraft on Flightgear over telnet connection."
 msgstr "Seguir a la aeonave en  FlightGear sobre conexión Telnet."
 
-#: utilpaisagem/gui/main.py:538
+#: utilpaisagem/gui/main.py:543
 msgid "Center on aircraft"
 msgstr "Centrar sobre la aeronave"
 
-#: utilpaisagem/gui/main.py:604
+#: utilpaisagem/gui/main.py:609
 msgid "FlightGear airports have been loaded."
 msgstr "Los aeropuertos de FlightGear han sido cargados."
 
-#: utilpaisagem/gui/main.py:609
+#: utilpaisagem/gui/main.py:614
 #, python-brace-format
 msgid "FlightGear airports file not found at {path}."
 msgstr "Archivo de aeropuertos de FlightGear no encontrado en: {path}."
 
-#: utilpaisagem/gui/main.py:640
+#: utilpaisagem/gui/main.py:645
 msgid "Could not read settings"
 msgstr ""
 
-#: utilpaisagem/gui/main.py:642
+#: utilpaisagem/gui/main.py:647
 msgid ""
 "Útil paisagem's settings file could not be read due to character decoding"
 " error. "
 msgstr ""
 
-#: utilpaisagem/gui/main.py:643
+#: utilpaisagem/gui/main.py:648
 msgid "Falling back to default settings. "
 msgstr ""
 
-#: utilpaisagem/gui/main.py:644
+#: utilpaisagem/gui/main.py:649
 msgid "Please avoid non-English caracters on this system."
 msgstr ""
 
-#: utilpaisagem/gui/main.py:668
+#: utilpaisagem/gui/main.py:673
 msgid "Image not found"
 msgstr "Imagen no encontrada"
 
-#: utilpaisagem/gui/main.py:669
+#: utilpaisagem/gui/main.py:674
 #, python-brace-format
 msgid "No image found for tile {index}."
 msgstr "No se han encontrado imágenes de la tesela {index}."
 
-#: utilpaisagem/gui/main.py:679
+#: utilpaisagem/gui/main.py:684
 msgid "Delete tile?"
 msgstr "¿Borrar la tesela?"
 
-#: utilpaisagem/gui/main.py:680
+#: utilpaisagem/gui/main.py:685
 #, python-brace-format
 msgid "Are you sure you want to delete tile {index}?"
 msgstr "¿Estás seguro de querer borrar la tesela {index}?"
 
-#: utilpaisagem/gui/main.py:694
+#: utilpaisagem/gui/main.py:699
 msgid "Delete region?"
 msgstr "¿Borrar la región?"
 
-#: utilpaisagem/gui/main.py:695
+#: utilpaisagem/gui/main.py:700
 #, python-brace-format
 msgid "Are you sure you want to delete region centered on {lat}, {lon}?"
 msgstr "¿Estaś seguro de querer borrar la región comprendida entre: {lat}, {lon}?"
 
-#: utilpaisagem/gui/main.py:716
+#: utilpaisagem/gui/main.py:721
 #, fuzzy
 msgid "Delete route?"
 msgstr "¿Borrar la tesela?"
 
-#: utilpaisagem/gui/main.py:717
+#: utilpaisagem/gui/main.py:722
 #, fuzzy
 msgid "Are you sure you want to delete the scenery from the current route?"
 msgstr "¿Estás seguro de querer borrar la tesela {index}?"
 
-#: utilpaisagem/gui/main.py:787
+#: utilpaisagem/gui/main.py:792
 msgid "Cannot decode clipboard contents as coordinates."
 msgstr ""
 
-#: utilpaisagem/gui/main.py:924
+#: utilpaisagem/gui/main.py:929
 msgid "Choose flight plan"
 msgstr "Elegir plan de vuelo"
 
-#: utilpaisagem/gui/main.py:926
+#: utilpaisagem/gui/main.py:931
 msgid "FlightGear flight plan"
 msgstr "Plan de vuelo de FlightGear"
 
-#: utilpaisagem/gui/main.py:937 utilpaisagem/gui/main.py:945
-#: utilpaisagem/gui/main.py:953
+#: utilpaisagem/gui/main.py:942 utilpaisagem/gui/main.py:950
+#: utilpaisagem/gui/main.py:958
 msgid "Unable to load route"
 msgstr "No se ha podido cargar la ruta"
 
-#: utilpaisagem/gui/main.py:938
+#: utilpaisagem/gui/main.py:943
 #, python-brace-format
 msgid "No waypoint found at file \"{file}\". Please check its integrity."
 msgstr ""
 "No se ha encontrado wayponint en \"{file}\". Por favor comprueba su "
 "integridad."
 
-#: utilpaisagem/gui/main.py:946
+#: utilpaisagem/gui/main.py:951
 #, fuzzy, python-brace-format
 msgid "Could not find file \"{file}\"."
 msgstr "No se puede encontrar la dirección {address}."
 
-#: utilpaisagem/gui/main.py:954
+#: utilpaisagem/gui/main.py:959
 #, python-brace-format
 msgid "Unable to load flight plan \"{file}\". Unknown error \"{e}\"."
 msgstr ""
 
-#: utilpaisagem/gui/main.py:978 utilpaisagem/gui/main.py:982
+#: utilpaisagem/gui/main.py:983 utilpaisagem/gui/main.py:987
 msgid "FlightGear's database"
 msgstr "Base de datos de FlightGear"
 
-#: utilpaisagem/gui/main.py:993
+#: utilpaisagem/gui/main.py:998
 msgid "Open Street Maps"
 msgstr "Open Street Maps"
 
-#: utilpaisagem/gui/main.py:1001
+#: utilpaisagem/gui/main.py:1006
 #, python-brace-format
 msgid "\"{address}\" found at {lat},{lon} using {using}."
 msgstr "\"{address}\" encontrada en {lat},{lon} usandose {using}."
 
-#: utilpaisagem/gui/main.py:1012
+#: utilpaisagem/gui/main.py:1017
 #, python-brace-format
 msgid "Could not find address {address}."
 msgstr "No se puede encontrar la dirección {address}."
 
-#: utilpaisagem/gui/main.py:1158
+#: utilpaisagem/gui/main.py:1163
 msgid "Stop following"
 msgstr "Parar el seguimiento"
 
-#: utilpaisagem/gui/main.py:1159
+#: utilpaisagem/gui/main.py:1164
 msgid "Stop following aircraft on FlightGear"
 msgstr "Parar el seguimiento de la aeronave en FlightGear"
 
 #: utilpaisagem/gui/settings_window.py:35
-#, python-brace-format
-msgid "{res} m/px range:"
+#, fuzzy, python-brace-format
+msgid "{res} m/px. Range:"
 msgstr "Rango de {res} m/px:"
 
 #: utilpaisagem/gui/settings_window.py:46
@@ -526,8 +531,8 @@ msgid "Maximum simultaneous downloads for each tile:"
 msgstr "Numero máximo de descargas simultaneas por cada tesela:"
 
 #: utilpaisagem/gui/settings_window.py:422
-msgid "Download size:"
-msgstr "Tamaño de la descarga:"
+msgid "Divide images with more than"
+msgstr ""
 
 #: utilpaisagem/gui/settings_window.py:432
 msgid "Image file format:"
@@ -1270,4 +1275,7 @@ msgstr "Error descargando la celda {index}[{line}][{cell}]: {e}."
 #~ "Latitude: {lat_top} to {lat_bottom}.\n"
 #~ "Longitude: {lon_left} to {lon_right}."
 #~ msgstr ""
+
+#~ msgid "Download size:"
+#~ msgstr "Tamaño de la descarga:"
 
