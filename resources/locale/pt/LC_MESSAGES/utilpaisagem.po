@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Útil paisagem 0.8.1\n"
 "Report-Msgid-Bugs-To: utilpaisagem.locale@visaocatolica.com.br\n"
-"POT-Creation-Date: 2026-12-22 23:56-0300\n"
-"PO-Revision-Date: 2026-12-22 23:56-0300\n"
+"POT-Creation-Date: 2026-12-23 00:57-0300\n"
+"PO-Revision-Date: 2026-12-23 00:58-0300\n"
 "Last-Translator: Leandro Arndt <utilpaisagem.locale@visaocatolica.com.br>\n"
 "Language-Team: pt <utilpaisagem.locale@visaocatolica.com.br>\\nPlural-Forms: "
 "nplurals=2; plural=(n != 1);\n"
@@ -60,7 +60,7 @@ msgstr "Erro tentando obter coordenadas do Flightgear (\"{exception}\")"
 msgid "Aircraft position is latitude {lat:.02f}, longitude {lon:.02f}"
 msgstr "A aeronave se encontra na latitude {lat:.02f} e longitude {lon:.02f}"
 
-#: utilpaisagem/gui/agents.py:227 utilpaisagem/gui/main.py:571
+#: utilpaisagem/gui/agents.py:227 utilpaisagem/gui/main.py:563
 msgid "Welcome to Útil paisagem"
 msgstr "Bem-vindo ao Útil Paisagem"
 
@@ -79,345 +79,349 @@ msgstr "Todos os {total} ladrilhos foram processados."
 msgid "Disk space used: {space} MB ({protected} MB protected)."
 msgstr "Espaço usado em disco: {space} MB ({protected} MB protegidos)."
 
-#: utilpaisagem/gui/main.py:162
+#: utilpaisagem/gui/main.py:160
 msgid "Show orthophotos folder"
 msgstr "Mostrar a pasta \"Orthophotos\""
 
-#: utilpaisagem/gui/main.py:166
+#: utilpaisagem/gui/main.py:164
 msgid "Rescan downloaded tiles"
 msgstr "Reexaminar ladrilhos baixados"
 
-#: utilpaisagem/gui/main.py:170
+#: utilpaisagem/gui/main.py:168
 msgid "Enforce disk usage limit"
 msgstr "Limitar uso do disco"
 
-#: utilpaisagem/gui/main.py:174
+#: utilpaisagem/gui/main.py:172
 msgid "Update translations"
 msgstr "Atualizar traduções"
 
-#: utilpaisagem/gui/main.py:179
+#: utilpaisagem/gui/main.py:177
 msgid "Quit"
 msgstr "Sair"
 
-#: utilpaisagem/gui/main.py:184
+#: utilpaisagem/gui/main.py:182
 msgid "Copy tile index"
 msgstr "Copiar índice do ladrilho"
 
-#: utilpaisagem/gui/main.py:188
+#: utilpaisagem/gui/main.py:186
 msgid "Copy coordinates"
 msgstr "Copiar coordenadas"
 
-#: utilpaisagem/gui/main.py:192
+#: utilpaisagem/gui/main.py:190
 msgid "Paste coordinates"
 msgstr "Colar coordenadas"
 
-#: utilpaisagem/gui/main.py:197 utilpaisagem/gui/main.py:408
+#: utilpaisagem/gui/main.py:195 utilpaisagem/gui/main.py:410
 msgid "Download tile"
 msgstr "Baixar ladrilho"
 
-#: utilpaisagem/gui/main.py:201
+#: utilpaisagem/gui/main.py:199
 msgid "Tile information"
 msgstr "Informações do ladrilho"
 
-#: utilpaisagem/gui/main.py:205 utilpaisagem/gui/tile_info.py:180
+#: utilpaisagem/gui/main.py:203 utilpaisagem/gui/tile_info.py:180
 msgid "Show tile image"
 msgstr "Mostrar imagem do ladrilho"
 
-#: utilpaisagem/gui/main.py:209 utilpaisagem/gui/main.py:418
+#: utilpaisagem/gui/main.py:207 utilpaisagem/gui/main.py:420
 msgid "Protect tile"
 msgstr "Proteger ladrilho"
 
-#: utilpaisagem/gui/main.py:213
+#: utilpaisagem/gui/main.py:211
 msgid "Unprotect tile"
 msgstr "Desproteger ladrilho"
 
-#: utilpaisagem/gui/main.py:217
+#: utilpaisagem/gui/main.py:215
 msgid "Delete tile"
 msgstr "Deletar ladrilho"
 
-#: utilpaisagem/gui/main.py:222 utilpaisagem/gui/main.py:413
+#: utilpaisagem/gui/main.py:220 utilpaisagem/gui/main.py:415
 msgid "Download region"
 msgstr "Baixar região"
 
-#: utilpaisagem/gui/main.py:226 utilpaisagem/gui/main.py:423
+#: utilpaisagem/gui/main.py:224 utilpaisagem/gui/main.py:425
 msgid "Protect region"
 msgstr "Proteger região"
 
-#: utilpaisagem/gui/main.py:230
+#: utilpaisagem/gui/main.py:228
 msgid "Unprotect region"
 msgstr "Desproteger região"
 
-#: utilpaisagem/gui/main.py:234
+#: utilpaisagem/gui/main.py:232
 msgid "Delete region"
 msgstr "Deletar região"
 
-#: utilpaisagem/gui/main.py:239 utilpaisagem/gui/main.py:490
+#: utilpaisagem/gui/main.py:237 utilpaisagem/gui/main.py:492
 msgid "Load route"
 msgstr "Carregar rota"
 
-#: utilpaisagem/gui/main.py:243 utilpaisagem/gui/main.py:495
+#: utilpaisagem/gui/main.py:241 utilpaisagem/gui/main.py:497
 msgid "Clear route"
 msgstr "Limpar rota"
 
-#: utilpaisagem/gui/main.py:247 utilpaisagem/gui/main.py:500
+#: utilpaisagem/gui/main.py:245 utilpaisagem/gui/main.py:502
 msgid "Download route"
 msgstr "Baixar rota"
 
-#: utilpaisagem/gui/main.py:251 utilpaisagem/gui/main.py:505
+#: utilpaisagem/gui/main.py:249 utilpaisagem/gui/main.py:507
 msgid "Protect route"
 msgstr "Proteger rota"
 
-#: utilpaisagem/gui/main.py:255
+#: utilpaisagem/gui/main.py:253
 msgid "Unprotect route"
 msgstr "Desproteger rota"
 
-#: utilpaisagem/gui/main.py:259
+#: utilpaisagem/gui/main.py:257
 msgid "Delete route scenery"
 msgstr "Deletar o cenário da rota"
 
-#: utilpaisagem/gui/main.py:264
+#: utilpaisagem/gui/main.py:262
+msgid "Basic settings"
+msgstr "Configurações básicas"
+
+#: utilpaisagem/gui/main.py:266
 msgid "Advanced settings"
 msgstr "Configurações avançadas"
 
-#: utilpaisagem/gui/main.py:269
+#: utilpaisagem/gui/main.py:271
 msgid "Online manual"
 msgstr "Manual online"
 
-#: utilpaisagem/gui/main.py:273
+#: utilpaisagem/gui/main.py:275
 msgid "Latest release"
 msgstr "Versão mais recente"
 
-#: utilpaisagem/gui/main.py:277
+#: utilpaisagem/gui/main.py:279
 msgid "License"
 msgstr "Licença"
 
-#: utilpaisagem/gui/main.py:281
+#: utilpaisagem/gui/main.py:283
 msgid "Found a bug?"
 msgstr "Encontrou um erro?"
 
-#: utilpaisagem/gui/main.py:285
+#: utilpaisagem/gui/main.py:287
 msgid "Contributors list"
 msgstr "Lista de contribuidores"
 
-#: utilpaisagem/gui/main.py:289
+#: utilpaisagem/gui/main.py:291
 msgid "Contribute"
 msgstr "Contribua"
 
-#: utilpaisagem/gui/main.py:293
+#: utilpaisagem/gui/main.py:295
 msgid "Donate"
 msgstr "Doe"
 
-#: utilpaisagem/gui/main.py:297
+#: utilpaisagem/gui/main.py:299
 msgid "File"
 msgstr "Arquivo"
 
-#: utilpaisagem/gui/main.py:301
+#: utilpaisagem/gui/main.py:303
 msgid "Edit"
 msgstr "Editar"
 
-#: utilpaisagem/gui/main.py:305
+#: utilpaisagem/gui/main.py:307
 msgid "Tile"
 msgstr "Ladrilho"
 
-#: utilpaisagem/gui/main.py:309
+#: utilpaisagem/gui/main.py:311
 msgid "Region"
 msgstr "Região"
 
-#: utilpaisagem/gui/main.py:313
+#: utilpaisagem/gui/main.py:315
 msgid "Route"
 msgstr "Rota"
 
-#: utilpaisagem/gui/main.py:317 utilpaisagem/gui/main.py:565
+#: utilpaisagem/gui/main.py:319
 msgid "Settings"
 msgstr "Configurações"
 
-#: utilpaisagem/gui/main.py:321
+#: utilpaisagem/gui/main.py:323
 msgid "Help"
 msgstr "Ajuda"
 
-#: utilpaisagem/gui/main.py:343
+#: utilpaisagem/gui/main.py:345
 msgid "Address or ICAO code:"
 msgstr "Endereço ou código ICAO:"
 
-#: utilpaisagem/gui/main.py:347
+#: utilpaisagem/gui/main.py:349
 msgid "Search"
 msgstr "Buscar"
 
-#: utilpaisagem/gui/main.py:361
+#: utilpaisagem/gui/main.py:363
 msgid "Select tile"
 msgstr "Selecionar ladrilho"
 
-#: utilpaisagem/gui/main.py:366 utilpaisagem/gui/main.py:428
+#: utilpaisagem/gui/main.py:368 utilpaisagem/gui/main.py:430
 msgid "Add waypoint"
 msgstr "Adicionar ponto de referência"
 
-#: utilpaisagem/gui/main.py:383
+#: utilpaisagem/gui/main.py:385
 msgid "Tile index:"
 msgstr "Índice do ladrilho:"
 
-#: utilpaisagem/gui/main.py:391
+#: utilpaisagem/gui/main.py:393
 msgid "Latitude:"
 msgstr "Latitude:"
 
-#: utilpaisagem/gui/main.py:400
+#: utilpaisagem/gui/main.py:402
 msgid "Longitude:"
 msgstr "Longitude:"
 
-#: utilpaisagem/gui/main.py:451
+#: utilpaisagem/gui/main.py:453
 msgid "Waypoints:"
 msgstr "Pontos de referência:"
 
-#: utilpaisagem/gui/main.py:470
+#: utilpaisagem/gui/main.py:472
 msgid "Rename"
 msgstr "Renomear"
 
-#: utilpaisagem/gui/main.py:475
+#: utilpaisagem/gui/main.py:477
 msgid "Remove Waypoint"
 msgstr "Remover ponto de referência"
 
-#: utilpaisagem/gui/main.py:480
+#: utilpaisagem/gui/main.py:482
 msgid "Up"
 msgstr "Acima"
 
-#: utilpaisagem/gui/main.py:485
+#: utilpaisagem/gui/main.py:487
 msgid "Down"
 msgstr "Abaixo"
 
-#: utilpaisagem/gui/main.py:530 utilpaisagem/gui/main.py:1169
+#: utilpaisagem/gui/main.py:532 utilpaisagem/gui/main.py:1161
 msgid "Follow aircraft"
 msgstr "Seguir aeronave"
 
-#: utilpaisagem/gui/main.py:535 utilpaisagem/gui/main.py:1170
+#: utilpaisagem/gui/main.py:537 utilpaisagem/gui/main.py:1162
 msgid "Follow aircraft on Flightgear over telnet connection."
 msgstr "Seguir aeronave no Flightgear usando conexão telnet."
 
-#: utilpaisagem/gui/main.py:543
+#: utilpaisagem/gui/main.py:545
 msgid "Center on aircraft"
 msgstr "Centralizar na aeronave"
 
-#: utilpaisagem/gui/main.py:609
+#: utilpaisagem/gui/main.py:601
 msgid "FlightGear airports have been loaded."
 msgstr "Aeroportos do FlightGear carregados."
 
-#: utilpaisagem/gui/main.py:614
+#: utilpaisagem/gui/main.py:606
 #, python-brace-format
 msgid "FlightGear airports file not found at {path}."
 msgstr "Arquivo de aeroportos do FlightGear não encontrado em {path}."
 
-#: utilpaisagem/gui/main.py:645
+#: utilpaisagem/gui/main.py:637
 msgid "Could not read settings"
 msgstr "Não foi possível ler as configurações"
 
-#: utilpaisagem/gui/main.py:647
+#: utilpaisagem/gui/main.py:639
 msgid ""
 "Útil paisagem's settings file could not be read due to character decoding error. "
 msgstr ""
 "O arquivo de configuração do Útil paisagem não pôde ser lido devido a um erro de "
 "decodificação de caracteres. "
 
-#: utilpaisagem/gui/main.py:648
+#: utilpaisagem/gui/main.py:640
 msgid "Falling back to default settings. "
 msgstr "Usando as configurações padrão. "
 
-#: utilpaisagem/gui/main.py:649
+#: utilpaisagem/gui/main.py:641
 msgid "Please avoid non-English caracters on this system."
 msgstr "Por favor, evite caracteres que não existam no inglês neste sistema."
 
-#: utilpaisagem/gui/main.py:673
+#: utilpaisagem/gui/main.py:665
 msgid "Image not found"
 msgstr "Imagem não encontrada"
 
-#: utilpaisagem/gui/main.py:674
+#: utilpaisagem/gui/main.py:666
 #, python-brace-format
 msgid "No image found for tile {index}."
 msgstr "Imagem não encontrada para o ladrilho {index}."
 
-#: utilpaisagem/gui/main.py:684
+#: utilpaisagem/gui/main.py:676
 msgid "Delete tile?"
 msgstr "Deletar ladrilho?"
 
-#: utilpaisagem/gui/main.py:685
+#: utilpaisagem/gui/main.py:677
 #, python-brace-format
 msgid "Are you sure you want to delete tile {index}?"
 msgstr "Deseja realmente deletar o ladrilho {index}?"
 
-#: utilpaisagem/gui/main.py:699
+#: utilpaisagem/gui/main.py:691
 msgid "Delete region?"
 msgstr "Deletar região?"
 
-#: utilpaisagem/gui/main.py:700
+#: utilpaisagem/gui/main.py:692
 #, python-brace-format
 msgid "Are you sure you want to delete region centered on {lat}, {lon}?"
 msgstr "Deseja realmente deletar a região com centro em {lat}, {lon}?"
 
-#: utilpaisagem/gui/main.py:721
+#: utilpaisagem/gui/main.py:713
 msgid "Delete route?"
 msgstr "Deletar rota?"
 
-#: utilpaisagem/gui/main.py:722
+#: utilpaisagem/gui/main.py:714
 msgid "Are you sure you want to delete the scenery from the current route?"
 msgstr "Deseja realmente deletar o cenário da rota atual?"
 
-#: utilpaisagem/gui/main.py:792
+#: utilpaisagem/gui/main.py:784
 msgid "Cannot decode clipboard contents as coordinates."
 msgstr ""
 "Não foi possível decodificar o conteúdo da área de transferência como "
 "coordenadas."
 
-#: utilpaisagem/gui/main.py:929
+#: utilpaisagem/gui/main.py:921
 msgid "Choose flight plan"
 msgstr "Escolher arquivo de plano de voo"
 
-#: utilpaisagem/gui/main.py:931
+#: utilpaisagem/gui/main.py:923
 msgid "FlightGear flight plan"
 msgstr "Plano de voo do FlightGear"
 
-#: utilpaisagem/gui/main.py:942 utilpaisagem/gui/main.py:950
-#: utilpaisagem/gui/main.py:958
+#: utilpaisagem/gui/main.py:934 utilpaisagem/gui/main.py:942
+#: utilpaisagem/gui/main.py:950
 msgid "Unable to load route"
 msgstr "Não foi possível carregar plano de voo"
 
-#: utilpaisagem/gui/main.py:943
+#: utilpaisagem/gui/main.py:935
 #, python-brace-format
 msgid "No waypoint found at file \"{file}\". Please check its integrity."
 msgstr ""
 "Nenhum ponto de referência encontrado no arquivo \"{file}\". Por favor, "
 "verifique sua integridade."
 
-#: utilpaisagem/gui/main.py:951
+#: utilpaisagem/gui/main.py:943
 #, python-brace-format
 msgid "Could not find file \"{file}\"."
 msgstr "Não foi possível encontrar o arquivo \"{file}\"."
 
-#: utilpaisagem/gui/main.py:959
+#: utilpaisagem/gui/main.py:951
 #, python-brace-format
 msgid "Unable to load flight plan \"{file}\". Unknown error \"{e}\"."
 msgstr ""
 "Não foi possível carregar o plano de voo \"{file}\". Erro desconhecido \"{e}\"."
 
-#: utilpaisagem/gui/main.py:983 utilpaisagem/gui/main.py:987
+#: utilpaisagem/gui/main.py:975 utilpaisagem/gui/main.py:979
 msgid "FlightGear's database"
 msgstr "Banco de dados do FlightGear"
 
-#: utilpaisagem/gui/main.py:998
+#: utilpaisagem/gui/main.py:990
 msgid "Open Street Maps"
 msgstr "Open Street Maps"
 
-#: utilpaisagem/gui/main.py:1006
+#: utilpaisagem/gui/main.py:998
 #, python-brace-format
 msgid "\"{address}\" found at {lat},{lon} using {using}."
 msgstr "\"{address}\" encontrado em {lat},{lon} utilizando {using}."
 
-#: utilpaisagem/gui/main.py:1017
+#: utilpaisagem/gui/main.py:1009
 #, python-brace-format
 msgid "Could not find address {address}."
 msgstr "Não foi possível encontrar {address}."
 
-#: utilpaisagem/gui/main.py:1163
+#: utilpaisagem/gui/main.py:1155
 msgid "Stop following"
 msgstr "Parar de seguir"
 
-#: utilpaisagem/gui/main.py:1164
+#: utilpaisagem/gui/main.py:1156
 msgid "Stop following aircraft on FlightGear"
 msgstr "Parar de seguir aeronave no Flightgear"
 
@@ -426,210 +430,11 @@ msgstr "Parar de seguir aeronave no Flightgear"
 msgid "{res} m/px. Range:"
 msgstr "{res} m/px. Alcance:"
 
-#: utilpaisagem/gui/settings_window.py:46 utilpaisagem/gui/settings_window.py:393
+#: utilpaisagem/gui/settings_window.py:46 utilpaisagem/gui/settings_window.py:704
 msgid "Km"
 msgstr "Km"
 
-#: utilpaisagem/gui/settings_window.py:192
-msgid "Útil paisagem advanced settings"
-msgstr "Configurações avançadas do Útil paisagem"
-
-#: utilpaisagem/gui/settings_window.py:204
-msgid "FlightGear"
-msgstr "FlightGear"
-
-#: utilpaisagem/gui/settings_window.py:206
-msgid "Paths"
-msgstr "Locais"
-
-#: utilpaisagem/gui/settings_window.py:211
-msgid "Path to FlightGear data folder:"
-msgstr "Pasta de dados do FlightGear:"
-
-#: utilpaisagem/gui/settings_window.py:222 utilpaisagem/gui/settings_window.py:242
-msgid "Choose folder"
-msgstr "Escolher pasta"
-
-#: utilpaisagem/gui/settings_window.py:231
-msgid "Path to scenery imagery:"
-msgstr "Pasta das imagens do cenário:"
-
-#: utilpaisagem/gui/settings_window.py:253
-msgid "FlightGear launch options"
-msgstr "Opções de inicialização do FlightGear"
-
-#: utilpaisagem/gui/settings_window.py:269
-msgid "FlightGear connection"
-msgstr "Conexão com o FlightGear"
-
-#: utilpaisagem/gui/settings_window.py:273
-msgid "Host:"
-msgstr "Servidor:"
-
-#: utilpaisagem/gui/settings_window.py:276
-msgid "Port:"
-msgstr "Porta:"
-
-#: utilpaisagem/gui/settings_window.py:284
-msgid "Interval retrieving aircraft location:"
-msgstr "Intervalo para obter a localização da aeronave:"
-
-#: utilpaisagem/gui/settings_window.py:287 utilpaisagem/gui/settings_window.py:300
-msgid "seconds"
-msgstr "segundos"
-
-#: utilpaisagem/gui/settings_window.py:297
-msgid "Connection timeout:"
-msgstr "Tempo limite de conexão:"
-
-#: utilpaisagem/gui/settings_window.py:317 utilpaisagem/gui/settings_window.py:379
-msgid "Download"
-msgstr "Download"
-
-#: utilpaisagem/gui/settings_window.py:321
-msgid "Image service"
-msgstr "Serviço de imagem"
-
-#: utilpaisagem/gui/settings_window.py:332
-msgid "Image service:"
-msgstr "Serviço de imagem:"
-
-#: utilpaisagem/gui/settings_window.py:349 utilpaisagem/gui/settings_window.py:734
-#, python-brace-format
-msgid "Availability area: {area}"
-msgstr "Área disponível: {area}"
-
-#: utilpaisagem/gui/settings_window.py:359 utilpaisagem/gui/settings_window.py:737
-#, python-brace-format
-msgid "Image service license at {link}"
-msgstr "Licença do serviço de imagem em {link}"
-
-#: utilpaisagem/gui/settings_window.py:385
-msgid "Download radius:"
-msgstr "Raio de download:"
-
-#: utilpaisagem/gui/settings_window.py:397
-msgid "Maximum simultaneous tiles to download:"
-msgstr "Número máximo de ladrilhos baixados simultaneamente:"
-
-#: utilpaisagem/gui/settings_window.py:409
-msgid "Maximum simultaneous downloads for each tile:"
-msgstr "Número máximo de downloads simultâneos para cada ladrilho:"
-
-#: utilpaisagem/gui/settings_window.py:422
-msgid "Divide images with more than"
-msgstr "Dividir imagens com mais de"
-
-#: utilpaisagem/gui/settings_window.py:432
-msgid "Image file format:"
-msgstr "Formato do arquivo de imagem:"
-
-#: utilpaisagem/gui/settings_window.py:438 utilpaisagem/gui/settings_window.py:441
-#: utilpaisagem/gui/settings_window.py:452 utilpaisagem/gui/settings_window.py:455
-#: utilpaisagem/gui/settings_window.py:800 utilpaisagem/gui/settings_window.py:801
-msgid "Yes"
-msgstr "Sim"
-
-#: utilpaisagem/gui/settings_window.py:438 utilpaisagem/gui/settings_window.py:441
-#: utilpaisagem/gui/settings_window.py:452 utilpaisagem/gui/settings_window.py:455
-msgid "No"
-msgstr "Não"
-
-#: utilpaisagem/gui/settings_window.py:445
-msgid "Download ocean tiles:"
-msgstr "Baixar ladrilhos oceânicos:"
-
-#: utilpaisagem/gui/settings_window.py:459
-msgid "Force download of single tiles:"
-msgstr "Forçar download de ladrilhos individuais:"
-
-#: utilpaisagem/gui/settings_window.py:486
-msgid "Image resolution"
-msgstr "Resolução da imagem"
-
-#: utilpaisagem/gui/settings_window.py:488
-msgid "Image"
-msgstr "Imagem"
-
-#: utilpaisagem/gui/settings_window.py:507
-msgid "Tile management"
-msgstr "Gerenciamento de ladrilhos"
-
-#: utilpaisagem/gui/settings_window.py:511
-msgid "Tile age"
-msgstr "Idade do ladrilho"
-
-#: utilpaisagem/gui/settings_window.py:517
-msgid "Days until downloading new image for tile:"
-msgstr "Dias até baixar nova imagem do ladrilho:"
-
-#: utilpaisagem/gui/settings_window.py:526
-msgid "Days before deleting unused tiles:"
-msgstr "Dias sem uso até deletar ladrilhos:"
-
-#: utilpaisagem/gui/settings_window.py:538
-msgid "Disk usage"
-msgstr "Uso do disco"
-
-#: utilpaisagem/gui/settings_window.py:544
-msgid "Maximum disk usage in megabytes:"
-msgstr "Uso máximo do armazenamento em megabytes:"
-
-#: utilpaisagem/gui/settings_window.py:550
-msgid "Automatically enforce disk usage limit"
-msgstr "Limitar automaticamente o uso do armazenamento"
-
-#: utilpaisagem/gui/settings_window.py:555
-#, python-brace-format
-msgid "Disk space used: {space} MB"
-msgstr "Espaço usado em disco: {space} MB"
-
-#: utilpaisagem/gui/settings_window.py:571
-msgid "Interface"
-msgstr "Interface"
-
-#: utilpaisagem/gui/settings_window.py:575
-msgid "Detail levels"
-msgstr "Nível de detalhes"
-
-#: utilpaisagem/gui/settings_window.py:581
-msgid "Maximum latitude and longitude range for 1 degree tiles display:"
-msgstr "Amplitude máxima de latitude e longitude para mostar ladrilhos de 1°:"
-
-#: utilpaisagem/gui/settings_window.py:592
-msgid "Maximum latitude and longitude range for scenery tiles display:"
-msgstr ""
-"Amplitude máxima de latitude e longitude para mostrar ladrilhos do cenário:"
-
-#: utilpaisagem/gui/settings_window.py:606
-msgid "User experience"
-msgstr "Experiência do usuário"
-
-#: utilpaisagem/gui/settings_window.py:615
-msgid "Zoom on selected tile."
-msgstr "Aproximar o ladrilho selecionado."
-
-#: utilpaisagem/gui/settings_window.py:624
-msgid "Fill downloaded scenery tiles."
-msgstr "Preencher ladrilhos baixados."
-
-#: utilpaisagem/gui/settings_window.py:633
-msgid "Automatically download new translations."
-msgstr "Baixar novas traduções automaticamente."
-
-#: utilpaisagem/gui/settings_window.py:645
-msgid "Cancel"
-msgstr "Cancelar"
-
-#: utilpaisagem/gui/settings_window.py:650
-msgid "Apply"
-msgstr "Aplicar"
-
-#: utilpaisagem/gui/settings_window.py:655
-msgid "Ok"
-msgstr "Ok"
-
-#: utilpaisagem/gui/settings_window.py:670
+#: utilpaisagem/gui/settings_window.py:95 utilpaisagem/gui/settings_window.py:981
 #, python-brace-format
 msgid ""
 "Start FlightGear with the following parameters:\n"
@@ -640,34 +445,247 @@ msgstr ""
 "            --telnet={port}\n"
 "            --fg-scenery={scenery_path}"
 
-#: utilpaisagem/gui/settings_window.py:680
-#, python-brace-format
-msgid "{size} lines"
-msgstr "{size} linhas"
-
-#: utilpaisagem/gui/settings_window.py:689
+#: utilpaisagem/gui/settings_window.py:106
 msgid "Choose FlightGear data directory"
 msgstr "Escolha o diretório de dados do FlightGear"
 
-#: utilpaisagem/gui/settings_window.py:698
+#: utilpaisagem/gui/settings_window.py:115
 msgid "Choose directory for photoscenery"
 msgstr "Diretório para o cenário fotográfico"
 
-#: utilpaisagem/gui/settings_window.py:753 utilpaisagem/gui/settings_window.py:761
-#: utilpaisagem/gui/settings_window.py:769 utilpaisagem/gui/settings_window.py:778
-#: utilpaisagem/gui/settings_window.py:786 utilpaisagem/gui/settings_window.py:794
-#: utilpaisagem/gui/settings_window.py:817 utilpaisagem/gui/settings_window.py:828
-#: utilpaisagem/gui/settings_window.py:836 utilpaisagem/gui/settings_window.py:843
-#: utilpaisagem/gui/settings_window.py:851 utilpaisagem/gui/settings_window.py:858
+#: utilpaisagem/gui/settings_window.py:185
+msgid "Útil paisagem basic settings"
+msgstr "Configurações básicas do Útil paisagem"
+
+#: utilpaisagem/gui/settings_window.py:197 utilpaisagem/gui/settings_window.py:521
+msgid "Paths"
+msgstr "Locais"
+
+#: utilpaisagem/gui/settings_window.py:202 utilpaisagem/gui/settings_window.py:526
+msgid "Path to FlightGear data folder:"
+msgstr "Pasta de dados do FlightGear:"
+
+#: utilpaisagem/gui/settings_window.py:213 utilpaisagem/gui/settings_window.py:233
+#: utilpaisagem/gui/settings_window.py:537 utilpaisagem/gui/settings_window.py:554
+msgid "Choose folder"
+msgstr "Escolher pasta"
+
+#: utilpaisagem/gui/settings_window.py:222 utilpaisagem/gui/settings_window.py:543
+msgid "Path to scenery imagery:"
+msgstr "Pasta das imagens do cenário:"
+
+#: utilpaisagem/gui/settings_window.py:244 utilpaisagem/gui/settings_window.py:565
+msgid "FlightGear launch options"
+msgstr "Opções de inicialização do FlightGear"
+
+#: utilpaisagem/gui/settings_window.py:260 utilpaisagem/gui/settings_window.py:581
+msgid "FlightGear connection"
+msgstr "Conexão com o FlightGear"
+
+#: utilpaisagem/gui/settings_window.py:264 utilpaisagem/gui/settings_window.py:585
+msgid "Host:"
+msgstr "Servidor:"
+
+#: utilpaisagem/gui/settings_window.py:267 utilpaisagem/gui/settings_window.py:587
+msgid "Port:"
+msgstr "Porta:"
+
+#: utilpaisagem/gui/settings_window.py:277 utilpaisagem/gui/settings_window.py:632
+msgid "Image service"
+msgstr "Serviço de imagem"
+
+#: utilpaisagem/gui/settings_window.py:288 utilpaisagem/gui/settings_window.py:643
+msgid "Image service:"
+msgstr "Serviço de imagem:"
+
+#: utilpaisagem/gui/settings_window.py:305 utilpaisagem/gui/settings_window.py:367
+#: utilpaisagem/gui/settings_window.py:660 utilpaisagem/gui/settings_window.py:999
+#, python-brace-format
+msgid "Availability area: {area}"
+msgstr "Área disponível: {area}"
+
+#: utilpaisagem/gui/settings_window.py:315 utilpaisagem/gui/settings_window.py:370
+#: utilpaisagem/gui/settings_window.py:670 utilpaisagem/gui/settings_window.py:1002
+#, python-brace-format
+msgid "Image service license at {link}"
+msgstr "Licença do serviço de imagem em {link}"
+
+#: utilpaisagem/gui/settings_window.py:344 utilpaisagem/gui/settings_window.py:956
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: utilpaisagem/gui/settings_window.py:349 utilpaisagem/gui/settings_window.py:961
+msgid "Apply"
+msgstr "Aplicar"
+
+#: utilpaisagem/gui/settings_window.py:354 utilpaisagem/gui/settings_window.py:966
+msgid "Ok"
+msgstr "Ok"
+
+#: utilpaisagem/gui/settings_window.py:382 utilpaisagem/gui/settings_window.py:1014
+#: utilpaisagem/gui/settings_window.py:1022
+#: utilpaisagem/gui/settings_window.py:1030
+#: utilpaisagem/gui/settings_window.py:1039
+#: utilpaisagem/gui/settings_window.py:1047
+#: utilpaisagem/gui/settings_window.py:1055
+#: utilpaisagem/gui/settings_window.py:1078
+#: utilpaisagem/gui/settings_window.py:1089
+#: utilpaisagem/gui/settings_window.py:1097
+#: utilpaisagem/gui/settings_window.py:1104
+#: utilpaisagem/gui/settings_window.py:1112
+#: utilpaisagem/gui/settings_window.py:1119
 msgid "Invalid value"
 msgstr "Valor inválido"
 
-#: utilpaisagem/gui/settings_window.py:754
+#: utilpaisagem/gui/settings_window.py:383 utilpaisagem/gui/settings_window.py:1015
 msgid "Invalid value in port configuration. Please inform an integer value."
 msgstr ""
 "Valor inválido na configuração da porta. Por favor, informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:762
+#: utilpaisagem/gui/settings_window.py:507
+msgid "Útil paisagem advanced settings"
+msgstr "Configurações avançadas do Útil paisagem"
+
+#: utilpaisagem/gui/settings_window.py:519
+msgid "FlightGear"
+msgstr "FlightGear"
+
+#: utilpaisagem/gui/settings_window.py:595
+msgid "Interval retrieving aircraft location:"
+msgstr "Intervalo para obter a localização da aeronave:"
+
+#: utilpaisagem/gui/settings_window.py:598 utilpaisagem/gui/settings_window.py:611
+msgid "seconds"
+msgstr "segundos"
+
+#: utilpaisagem/gui/settings_window.py:608
+msgid "Connection timeout:"
+msgstr "Tempo limite de conexão:"
+
+#: utilpaisagem/gui/settings_window.py:628 utilpaisagem/gui/settings_window.py:690
+msgid "Download"
+msgstr "Download"
+
+#: utilpaisagem/gui/settings_window.py:696
+msgid "Download radius:"
+msgstr "Raio de download:"
+
+#: utilpaisagem/gui/settings_window.py:708
+msgid "Maximum simultaneous tiles to download:"
+msgstr "Número máximo de ladrilhos baixados simultaneamente:"
+
+#: utilpaisagem/gui/settings_window.py:720
+msgid "Maximum simultaneous downloads for each tile:"
+msgstr "Número máximo de downloads simultâneos para cada ladrilho:"
+
+#: utilpaisagem/gui/settings_window.py:733
+msgid "Divide images with more than"
+msgstr "Dividir imagens com mais de"
+
+#: utilpaisagem/gui/settings_window.py:743
+msgid "Image file format:"
+msgstr "Formato do arquivo de imagem:"
+
+#: utilpaisagem/gui/settings_window.py:749 utilpaisagem/gui/settings_window.py:752
+#: utilpaisagem/gui/settings_window.py:763 utilpaisagem/gui/settings_window.py:766
+#: utilpaisagem/gui/settings_window.py:1061
+#: utilpaisagem/gui/settings_window.py:1062
+msgid "Yes"
+msgstr "Sim"
+
+#: utilpaisagem/gui/settings_window.py:749 utilpaisagem/gui/settings_window.py:752
+#: utilpaisagem/gui/settings_window.py:763 utilpaisagem/gui/settings_window.py:766
+msgid "No"
+msgstr "Não"
+
+#: utilpaisagem/gui/settings_window.py:756
+msgid "Download ocean tiles:"
+msgstr "Baixar ladrilhos oceânicos:"
+
+#: utilpaisagem/gui/settings_window.py:770
+msgid "Force download of single tiles:"
+msgstr "Forçar download de ladrilhos individuais:"
+
+#: utilpaisagem/gui/settings_window.py:797
+msgid "Image resolution"
+msgstr "Resolução da imagem"
+
+#: utilpaisagem/gui/settings_window.py:799
+msgid "Image"
+msgstr "Imagem"
+
+#: utilpaisagem/gui/settings_window.py:818
+msgid "Tile management"
+msgstr "Gerenciamento de ladrilhos"
+
+#: utilpaisagem/gui/settings_window.py:822
+msgid "Tile age"
+msgstr "Idade do ladrilho"
+
+#: utilpaisagem/gui/settings_window.py:828
+msgid "Days until downloading new image for tile:"
+msgstr "Dias até baixar nova imagem do ladrilho:"
+
+#: utilpaisagem/gui/settings_window.py:837
+msgid "Days before deleting unused tiles:"
+msgstr "Dias sem uso até deletar ladrilhos:"
+
+#: utilpaisagem/gui/settings_window.py:849
+msgid "Disk usage"
+msgstr "Uso do disco"
+
+#: utilpaisagem/gui/settings_window.py:855
+msgid "Maximum disk usage in megabytes:"
+msgstr "Uso máximo do armazenamento em megabytes:"
+
+#: utilpaisagem/gui/settings_window.py:861
+msgid "Automatically enforce disk usage limit"
+msgstr "Limitar automaticamente o uso do armazenamento"
+
+#: utilpaisagem/gui/settings_window.py:866
+#, python-brace-format
+msgid "Disk space used: {space} MB"
+msgstr "Espaço usado em disco: {space} MB"
+
+#: utilpaisagem/gui/settings_window.py:882
+msgid "Interface"
+msgstr "Interface"
+
+#: utilpaisagem/gui/settings_window.py:886
+msgid "Detail levels"
+msgstr "Nível de detalhes"
+
+#: utilpaisagem/gui/settings_window.py:892
+msgid "Maximum latitude and longitude range for 1 degree tiles display:"
+msgstr "Amplitude máxima de latitude e longitude para mostar ladrilhos de 1°:"
+
+#: utilpaisagem/gui/settings_window.py:903
+msgid "Maximum latitude and longitude range for scenery tiles display:"
+msgstr ""
+"Amplitude máxima de latitude e longitude para mostrar ladrilhos do cenário:"
+
+#: utilpaisagem/gui/settings_window.py:917
+msgid "User experience"
+msgstr "Experiência do usuário"
+
+#: utilpaisagem/gui/settings_window.py:926
+msgid "Zoom on selected tile."
+msgstr "Aproximar o ladrilho selecionado."
+
+#: utilpaisagem/gui/settings_window.py:935
+msgid "Fill downloaded scenery tiles."
+msgstr "Preencher ladrilhos baixados."
+
+#: utilpaisagem/gui/settings_window.py:944
+msgid "Automatically download new translations."
+msgstr "Baixar novas traduções automaticamente."
+
+#: utilpaisagem/gui/settings_window.py:991
+#, python-brace-format
+msgid "{size} lines"
+msgstr "{size} linhas"
+
+#: utilpaisagem/gui/settings_window.py:1023
 msgid ""
 "Invalid value in following interval configuration. Please inform an integer "
 "value."
@@ -675,20 +693,20 @@ msgstr ""
 "Valor inválido na configuração do intervalo de acompanhamento. Por favor, "
 "informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:770
+#: utilpaisagem/gui/settings_window.py:1031
 msgid ""
 "Invalid value in connection timeout configuration. Please inform a numeric value."
 msgstr ""
 "Valor inválido na configuração da porta. Por favor, informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:779
+#: utilpaisagem/gui/settings_window.py:1040
 msgid ""
 "Invalid value in download radius configuration. Please inform an integer value."
 msgstr ""
 "Valor inválido na configuração do raio de download. Por favor, informe um valor "
 "inteiro."
 
-#: utilpaisagem/gui/settings_window.py:787
+#: utilpaisagem/gui/settings_window.py:1048
 msgid ""
 "Invalid value in maximum simultaneous tiles configuration. Please inform an "
 "integer value."
@@ -696,7 +714,7 @@ msgstr ""
 "Valor inválido na configuração do número máximo de ladrilhos simultâneos. Por "
 "favor, informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:795
+#: utilpaisagem/gui/settings_window.py:1056
 msgid ""
 "Invalid value in maximum simultaneous downloads for each tile configuration. "
 "Please inform an integer value."
@@ -704,7 +722,7 @@ msgstr ""
 "Valor inválido na configuração do número máximo de downloads simultâneos para "
 "cada ladrilho. Por favor, informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:818
+#: utilpaisagem/gui/settings_window.py:1079
 #, python-brace-format
 msgid ""
 "Invalid distance value in image resolution configuration ({r}). Please inform an "
@@ -713,33 +731,33 @@ msgstr ""
 "Valor inválido na configuração da resolução da imagem ({r}). Por favor,informe "
 "um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:819
+#: utilpaisagem/gui/settings_window.py:1080
 #, python-brace-format
 msgid "{res} m/px"
 msgstr "{res} m/px"
 
-#: utilpaisagem/gui/settings_window.py:829
+#: utilpaisagem/gui/settings_window.py:1090
 msgid ""
 "Invalid value in tile renewal age configuration. Please inform an integer value."
 msgstr ""
 "Valor inválido na configuração de renovação de ladrilhos. Por favor, informe um "
 "valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:837
+#: utilpaisagem/gui/settings_window.py:1098
 msgid ""
 "Invalid value in tile deletion age configuration. Please inform an integer value."
 msgstr ""
 "Valor inválido na configuração da idade de remoção de ladrilho. Por favor, "
 "informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:844
+#: utilpaisagem/gui/settings_window.py:1105
 msgid ""
 "Invalid value in disk usage limit configuration. Please inform an integer value."
 msgstr ""
 "Valor inválido na configuração do limite de uso do armazenamento. Por favor, "
 "informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:852
+#: utilpaisagem/gui/settings_window.py:1113
 msgid ""
 "Invalid value in degree tile visualization configuration. Please inform an "
 "integer value."
@@ -747,7 +765,7 @@ msgstr ""
 "Valor inválido na configuração de visualização de ladrilhos de 1°. Por favor, "
 "informe um valor inteiro."
 
-#: utilpaisagem/gui/settings_window.py:859
+#: utilpaisagem/gui/settings_window.py:1120
 msgid ""
 "Invalid value in scenery tile visualization configuration. Please inform an "
 "integer value."
